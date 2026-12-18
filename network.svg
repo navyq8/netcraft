@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 344" role="img">
+<title>Dense network with layer widths 4, 8, 6, 2 and 108 parameters</title>
+<rect width="900" height="344" rx="15" fill="#0c192d"/>
+<path d="M72,113L324,65 M72,113L324,89 M72,113L324,113 M72,113L324,137 M72,113L324,161 M72,113L324,185 M72,113L324,209 M72,113L324,233 M72,137L324,65 M72,137L324,89 M72,137L324,113 M72,137L324,137 M72,137L324,161 M72,137L324,185 M72,137L324,209 M72,137L324,233 M72,161L324,65 M72,161L324,89 M72,161L324,113 M72,161L324,137 M72,161L324,161 M72,161L324,185 M72,161L324,209 M72,161L324,233 M72,185L324,65 M72,185L324,89 M72,185L324,113 M72,185L324,137 M72,185L324,161 M72,185L324,185 M72,185L324,209 M72,185L324,233 M324,65L576,89 M324,65L576,113 M324,65L576,137 M324,65L576,161 M324,65L576,185 M324,65L576,209 M324,89L576,89 M324,89L576,113 M324,89L576,137 M324,89L576,161 M324,89L576,185 M324,89L576,209 M324,113L576,89 M324,113L576,113 M324,113L576,137 M324,113L576,161 M324,113L576,185 M324,113L576,209 M324,137L576,89 M324,137L576,113 M324,137L576,137 M324,137L576,161 M324,137L576,185 M324,137L576,209 M324,161L576,89 M324,161L576,113 M324,161L576,137 M324,161L576,161 M324,161L576,185 M324,161L576,209 M324,185L576,89 M324,185L576,113 M324,185L576,137 M324,185L576,161 M324,185L576,185 M324,185L576,209 M324,209L576,89 M324,209L576,113 M324,209L576,137 M324,209L576,161 M324,209L576,185 M324,209L576,209 M324,233L576,89 M324,233L576,113 M324,233L576,137 M324,233L576,161 M324,233L576,185 M324,233L576,209 M576,89L828,137 M576,89L828,161 M576,113L828,137 M576,113L828,161 M576,137L828,137 M576,137L828,161 M576,161L828,137 M576,161L828,161 M576,185L828,137 M576,185L828,161 M576,209L828,137 M576,209L828,161" fill="none" stroke="#7fcde5" stroke-opacity=".31" stroke-width="1.4"/>
+<circle cx="72" cy="113" r="6.5" fill="#92bfff"/>
+<circle cx="72" cy="137" r="6.5" fill="#92bfff"/>
+<circle cx="72" cy="161" r="6.5" fill="#92bfff"/>
+<circle cx="72" cy="185" r="6.5" fill="#92bfff"/>
+<circle cx="324" cy="65" r="6.5" fill="#71e5cf"/>
+<circle cx="324" cy="89" r="6.5" fill="#71e5cf"/>
+<circle cx="324" cy="113" r="6.5" fill="#71e5cf"/>
+<circle cx="324" cy="137" r="6.5" fill="#71e5cf"/>
+<circle cx="324" cy="161" r="6.5" fill="#71e5cf"/>
+<circle cx="324" cy="185" r="6.5" fill="#71e5cf"/>
+<circle cx="324" cy="209" r="6.5" fill="#71e5cf"/>
+<circle cx="324" cy="233" r="6.5" fill="#71e5cf"/>
+<circle cx="576" cy="89" r="6.5" fill="#71e5cf"/>
+<circle cx="576" cy="113" r="6.5" fill="#71e5cf"/>
+<circle cx="576" cy="137" r="6.5" fill="#71e5cf"/>
+<circle cx="576" cy="161" r="6.5" fill="#71e5cf"/>
+<circle cx="576" cy="185" r="6.5" fill="#71e5cf"/>
+<circle cx="576" cy="209" r="6.5" fill="#71e5cf"/>
+<circle cx="828" cy="137" r="6.5" fill="#ffc177"/>
+<circle cx="828" cy="161" r="6.5" fill="#ffc177"/>
+<g font-family="ui-monospace, monospace" text-anchor="middle" font-size="13">
+<text x="72" y="32" fill="#92bfff">INPUT</text>
+<text x="72" y="284" font-size="19" fill="#f3f6fd">4</text>
+<text x="324" y="32" fill="#71e5cf">HIDDEN 1</text>
+<text x="324" y="284" font-size="19" fill="#f3f6fd">8</text>
+<text x="576" y="32" fill="#71e5cf">HIDDEN 2</text>
+<text x="576" y="284" font-size="19" fill="#f3f6fd">6</text>
+<text x="828" y="32" fill="#ffc177">OUTPUT</text>
+<text x="828" y="284" font-size="19" fill="#f3f6fd">2</text>
+<text x="450" y="322" font-size="15" fill="#b3c2d5">108 parameters</text>
+</g></svg>
